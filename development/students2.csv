@@ -1,0 +1,87 @@
+student_id,first_name,last_name,preferred_name,home_dojo_id,group,active,status,start_date,current_grade,guardian_name,guardian_contact,notes
+ST-001,Ian,McGregor,Ian,all,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Fixed ID
+ST-002,Bradley,Smith,Bradley,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Fixed ID; Alias in source: Brad Smith
+ST-003,Garry,McDougall,Garry,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Fixed ID
+ST-004,AJ,Gardesani,AJ,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-005,Aaliyah,Skeer,Aaliyah,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-006,Adelle,,Adelle,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-007,Aire,,Aire,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-008,Alex,,Alex,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-009,Alexandria,,Alexandria,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-010,Amelia,Didsbury,Amelia,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Alias: Amelie Didsbury (was ST-011); Alias: Nean Didsbury (was ST-064)
+ST-012,Andrew,Collis,Andrew,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Alias: Andrew Gillis (was ST-013)
+ST-014,Angus,Smith,Angus,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-015,Anya,Cardsean,Anya,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-016,Bart,David,Bart,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-017,Bella,Aarts,Bella,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-018,Braxton,,Braxton,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-019,Byron,Haydon,Byron,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-020,Cooper,,Cooper,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-021,Daimon,Haydon,Daimon,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-022,Dylan,Connell,Dylan,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-023,Ella,David,Ella,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-024,Emberly,Collis,Emberly,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-025,Ethan,,Ethan,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-026,Evangeline,Haydon,Evangeline,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-027,Floyd,Packer,Floyd,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-028,Frankie,Abele,Frankie,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-029,Georgie,Holland,Georgie,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-030,Grayson,,Grayson,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-031,Hamish,Earl,Hamish,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-032,Haneef,Haymat,Haneef,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-033,Hannah,,Hannah,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-034,Harry,Weir,Harry,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-035,Hendrix,McRostie,Hendrix,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-036,Indigo,,Indigo,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-037,Ingrid,,Ingrid,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-038,Jaemes,Philip,Jaemes,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-039,Jake,Carter,Jake,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-040,Jami,,Jami,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-041,Jayden,,Jayden,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-042,Jeffery,Moruto,Jeffery,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-043,Joanna,Kemp,Joanna,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-044,Joey,Weir,Joey,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-045,Justin,Barr,Justin,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-046,Kai,Connell,Kai,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-047,Kain,Didsbury,Kain,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-048,Katana,,Katana,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-049,Katya,,Katya,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-050,Lauchie,Haase,Lauchie,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-051,Leah,Haydon,Leah,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-052,Leon,Haydon,Leon,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-053,Levi,Smith,Levi,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-054,Linda,Finch,Linda,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-055,Lucy,McRostie,Lucy,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-056,Luke,Loftes,Luke,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-057,Mason,Jones,Mason,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-058,Matt,Arnold,Matt,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-059,Max,Carter,Max,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-060,Milo,Slotegraaf,Milo,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-061,Monique,McRostie,Monique,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-062,Mya,,Mya,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-063,Myles,Ojeda,Myles,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-065,Nicholas,Little,Nicholas,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-066,Niko,Slotegraaf,Niko,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-067,Olivia,,Olivia,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-068,Paige,Haydon,Paige,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-069,Patrick,,Patrick,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-070,Phoebe,Bobbin-Arnold,Phoebe,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-071,Pippa,Holland,Pippa,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-072,Racer,,Racer,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-073,Rick,Errington,Rick,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-074,Riley,Jones,Riley,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-075,Rylan,Jones,Rylan,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-076,Ryan,Ojeda,Ryan,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-077,Rylan,Jones,Rylan,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-079,Sam,Skeer,Sam,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Alias: Sam S. (was ST-078)
+ST-080,Shawn,Kemp,Shawn,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-081,Steven,Sutherland,Steven,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-082,Stevie,Abele,Stevie,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-083,Stevie,,Stevie,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-084,Suzann,Skeer,Suzann,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-085,Teagan,,Teagan,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-086,Tom,,Tom,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-087,Tremaine,,Tremaine,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-088,Waymat,,Waymat,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Surname TBC; Single-token name
+ST-089,Willow,Tyers,Willow,allendale,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv
+ST-090,Xavier,,Xavier,millicent,,Y,unknown,,,,,Imported from Dojo_Unique_Names_With_Main_Dojo.csv; Alias: Previously recorded as Xavier Carter; corrected to single-name Xavier; Alias: Xavier (single-name) (was ST-091)

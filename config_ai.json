@@ -1,0 +1,10 @@
+{
+  "vision_model": "gpt-4o-mini",
+  "fallback_model": "gpt-4o",
+  "confidence_threshold": 0.75,
+  "recall_trigger_ratio": 0.85,
+  "enable_region_scan": true,
+  "region_slices": 3,
+  "region_overlap": 0.15,
+  "near_duplicate_threshold": 88
+}

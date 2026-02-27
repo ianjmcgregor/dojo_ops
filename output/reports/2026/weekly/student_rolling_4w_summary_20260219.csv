@@ -1,0 +1,99 @@
+asof,window_start,window_days,student_id,display_name,home_dojo_id,active,status,attendances_last_window,last_attended_date,flag
+2026-02-19,2026-01-22,28,ST-001,Ian McGregor,all,Y,unknown,2,2026-02-19,
+2026-02-19,2026-01-22,28,ST-002,Bradley Smith,millicent,Y,unknown,1,2026-02-19,
+2026-02-19,2026-01-22,28,ST-003,Garry McDougall,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-004,Jeff  Moritto,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-005,Anya Cardsean,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-006,Rylan Jones,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-007,Sam Skeer,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-008,Jake Carter,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-010,Shawn Kemp,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-011,Steven Sutherland,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-012,Hendrix McRostie,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-013,Harry Weir,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-014,Stevie Abele,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-015,Haneef Haymat,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-016,Hamish Earl,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-017,Georgie Holland,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-018,Frankie Abele,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-019,Floyd Packer,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-020,Evangeline Haydon,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-021,Bruce Turner,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-022,Emberly Collis,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-024,Dylan Connell,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-025,Daimon Haydon,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-026,Suezan Skeer,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-028,Bella Aarts,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-030,Joanna Kemp,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-031,Joey Weir,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-032,Mason Jones,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-034,Rick Errington,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-035,Niko Slotegraaf,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-036,Nicholas Little,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-037,Myles Ojeda,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-038,Riley Jones,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-039,Monique McRostie,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-041,Max Carter,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-042,Matt Arnold,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-043,Luke Loftes,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-044,Justin Barr,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-045,Lucy McRostie,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-046,Linda Finch,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-047,Levi Smith,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-050,Lauchie Haase,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-051,Ryan Ojeda,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-052,Kain Didsbury,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-053,Kai Connell,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-054,Pippa Holland,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-055,Bart David,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-056,Angus Smith,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-057,Owen Cosgrove,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-058,Hannah Staskevicius,allendale,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-059,Rowan Black,allendale,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-060,Indigo Tucker,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-061,Farid,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-062,Farid,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-063,Tucker,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-064,Rick Errington,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-065,Aki Weerasingha,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-066,Bunnett,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-067,Johnston,allendale,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-068,Andrew Collis,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-069,Johnston,allendale,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-070,Sandercock,allendale,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-071,Sandercock,allendale,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-072,Hill,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-073,Bell,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-074,Schultz,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-075,Matthews,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-076,Matthews,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-078,Wookey,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-079,Yates,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-080,VonDuve,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-081,Amelia Didsbury,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-082,Willow Tyers,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-083,Aaliyah Skeer,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-084,AJ Gardesani,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-085,Nate Ansink,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-086,Aire Brereton,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-088,Brown,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-089,Rosenthal,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-090,Rosenthal,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-092,Staskevicius,allendale,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-093,Lawal,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-094,Lawal,millicent,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-095,Phoebe Bobbin-Arnold,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-097,Waymat,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-098,Tremaine,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-099,Tom,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-100,Teagan,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-101,Racer,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-102,Ethan,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-104,Olivia,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-105,Adelle,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-107,Alex,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-110,Cooper,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-117,Katana,millicent,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-119,Mya Coutts,allendale,Y,unknown,0,,never_attended
+2026-02-19,2026-01-22,28,ST-120,Avika Singh,mt_gambier,Y,,0,,never_attended
+2026-02-19,2026-01-22,28,ST-121,Avika Singh,mt_gambier,Y,,0,,never_attended
