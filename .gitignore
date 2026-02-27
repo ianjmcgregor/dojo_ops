@@ -32,3 +32,15 @@ imports/**
 
 # Logs
 *.log
+
+# Private / operational data
+private/
+development/
+data/_backups/
+output/
+data/.~lock.*
+*.lock
+
+# Keep example templates only
+data/*.csv
+!data/*.example.csv
